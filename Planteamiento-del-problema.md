@@ -1,0 +1,5 @@
+Actualmente, muchos torneos de fútbol amateur son administrados de forma manual mediante hojas de cálculo, grupos de WhatsApp y registros en papel. Esto provoca problemas como calendarios desorganizados, pérdida de información, errores en el registro de resultados y poca transparencia para los equipos participantes.
+
+Además, la información suele estar dispersa, dificultando el seguimiento del torneo y la consulta de estadísticas, posiciones o programación de partidos. Como consecuencia, los organizadores invierten más tiempo en tareas administrativas y aumentan las posibilidades de cometer errores.
+
+Ante esta situación, surge la necesidad de desarrollar una plataforma que centralice toda la gestión del torneo en un solo sistema. TorneoJAV busca ofrecer una solución que permita administrar equipos, jugadores, calendarios, resultados y tablas de posiciones de manera organizada, segura y en tiempo real, mejorando la experiencia tanto de los organizadores como de los participantes.
